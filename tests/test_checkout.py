@@ -3,6 +3,8 @@ import pytest
 from shopcore.checkout import calculate_checkout_total
 from shopcore.models import CartItem
 
+# test
+
 
 @pytest.fixture
 def sample_cart():
